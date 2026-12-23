@@ -88,8 +88,8 @@
                 {
                     "type": "archive",
                     "archive-type": "tar-xz",
-                    "url": "https://gitlab.com/api/v4/projects/37464215/packages/generic/flare/0.23.2/flare-0.23.2.tar.xz",
-                    "sha256": "c4ad030d5cc2654f82f30530e1ee593cb08d5e37d76fc9ca4827966e24df4674"
+                    "url": "https://gitlab.com/api/v4/projects/37464215/packages/generic/flare/0.23.3/flare-0.23.3.tar.xz",
+                    "sha256": "aab6ad7ef967a5a7b7a227e7d416e67a2b8e1fcf2fe0e9a17c5754877809645f"
                 }
             ]
         }
